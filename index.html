@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+    <link rel="stylesheet" href="styles.css">
+    <title>Age calculator</title>
+</head>
+
+<body>
+    <div class="x-outer">
+        <div id="outer-container" class="outer-container">
+            <div class="title">
+                <img src="assets/icons8-birthday-96.png" width="65px" height="65px">  
+                <h1 class="title">Age Calculator</h1>
+            </div>
+            <div class="error"><p class="display-error" id="display-error" style="visibility: hidden;">Enter the date.</p></div>
+            <div id="inner-container" class="inner-container">
+                <div id="from-date" class="from-date">
+                    <label for="date-of-birth">Date of Birth :</label>
+                    <input type="date" id="date-of-birth" class="date-of-birth">
+
+                </div>
+                <div id="to-date" class="to-date">
+                    <label for="age-till-date">Age till date :</label>
+                    <input type="date" id="age-till-date" class="age-till-date">
+                </div>
+                <div id="result-age" class="result-age">
+                    <button onclick="calculateAge()" id="calc" class="calc">Calculate</button>
+                    <p class="age" id="age"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+
+</html>

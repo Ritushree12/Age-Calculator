@@ -1,0 +1,86 @@
+body {
+  background-color: #ffd400;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  display: block;
+}
+.outer-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #c66c00;
+  border-radius: 12px;
+  margin: 25px;
+  padding: 25px;
+  background-color: #fff192;
+}
+.inner-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #ca8a01;
+  border-radius: 12px;
+  margin: 25px;
+  padding: 25px;
+  background-color: #ffdd3c;
+}
+.x-outer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.from-date,
+.to-date,
+.result-age {
+  margin: 15px;
+}
+
+input {
+  padding: 10px;
+  outline: none;
+  border: 1.5px solid #c66c00;
+  border-radius: 12px;
+}
+input[type="date"]::placeholder {
+  font-size: 12px;
+  color: #8a3600;
+}
+
+button {
+  padding: 10px;
+  background-color: #ffffb7;
+  border: 2.5px solid #c66c00;
+  color: #8a3600;
+  border-radius: 20px;
+  font-size: 20px;
+  transition: transform 0.2s;
+}
+button:hover {
+  transform: scale(1.15);
+}
+button:active {
+  transform: scale(0.95);
+}
+.title {
+  color: #620b00;
+  text-shadow: -1px -1px 0 #ffffb7, 1px -1px 0 #ffffb7, -1px 1px 0 #ffffb7,
+    1px 1px 0 #ffffb7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.age {
+  color: #620b00;
+}
+.display-error {
+  text-align: center;
+  border: 1px solid red;
+  color: red;
+  background-color: rgb(234, 193, 193);
+  padding: 10px;
+}
